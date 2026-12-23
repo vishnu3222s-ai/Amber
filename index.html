@@ -8,7 +8,25 @@
   </head>
   <body>
     <main class="game-shell">
-      <canvas id="game-canvas" width="960" height="540" aria-label="Game canvas"></canvas>
+      <section class="game-frame" aria-label="Game">
+        <canvas id="game-canvas" width="960" height="540" aria-label="Game canvas"></canvas>
+
+        <div id="main-menu" class="main-menu" role="group" aria-label="Main menu">
+          <p class="eyebrow">Welcome to</p>
+          <h1>Game Project</h1>
+          <p class="menu-description">Choose an option to begin.</p>
+          <div class="menu-actions">
+            <button id="start-button" class="menu-button primary" type="button">Start Game</button>
+            <button id="instructions-button" class="menu-button" type="button">Instructions</button>
+          </div>
+        </div>
+
+        <dialog id="instructions-dialog" aria-labelledby="instructions-title">
+          <h2 id="instructions-title">How to Play</h2>
+          <p>Use the Start Game button to begin. Additional gameplay controls can be added here.</p>
+          <button id="close-instructions" class="menu-button primary" type="button">Got it</button>
+        </dialog>
+      </section>
     </main>
     <script type="module" src="./src/main.js"></script>
   </body>
